@@ -1,4 +1,6 @@
- * **__Effects:__**
+Other syntax will arrive along the way. 
+
+* **__Effects:__**
 	* ``create [a] team named %string% with min[imum] [player] integer max[imum] [player] integer for mini game integer`` - Create a Team.
 	* ``remove [the] team named %string% from [the] mini game %string%`` - Create a Team.
 	* ``create [a] mini game named %string% with min[imum] [player] integer max[imum] [player] integer`` - Create a mini game.
