@@ -8,7 +8,7 @@ Other syntax will arrive along the way.
 	* ``make %player% join team %string% from %string%`` - Make join a player a team.
 	* ``make %player% leave team %string% from %string%`` - Make leave a player a team.
 	* ``make %player% join [the] mini game %string%`` - Make join a player from a mini game.
-        * ``make %player% leave [the] mini game %string%`` - Make leave a player from mini game
+	* ``make %player% leave [the] mini game %string%`` - Make leave a player from mini game
 	* ``add %integer% point[s] for [the] team %string% from %string%`` - Add points for a team.
 	* ``remove %integer% point[s] from [the] team %string% from %string%`` - Remove points from a team.
 	* ``reset point[s] for [the] team %string% from %string%`` - Reset points for a team.
