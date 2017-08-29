@@ -5,4 +5,5 @@ GameAPI contain a yaml file dynamic. This file is all time active and check logs
 The path of the file : **"plugins/GameAPI"**
 
 Tested in version : 1.12.1
+
 Need : SkQuery, SkUtilities and MundoSk
