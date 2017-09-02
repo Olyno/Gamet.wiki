@@ -14,7 +14,7 @@ Other syntax will arrive along the way.
     * ``evt "player left mini game"`` - When a player left a mini game.
 * **__Effects:__**
 	* ``create [a] team named %string% with min[imum] [player] %integer% max[imum] [player] %integer% for mini game %string%`` - Create a Team.
-	* ``remove [the] team named %string% from [the] mini game %string%`` - Create a Team.
+	* ``remove [the] team named %string% from [the] mini game %string%`` - Remove a Team.
 	* ``create [a] mini game named %string% with min[imum] [player] %integer% max[imum] [player] %integer%`` - Create a mini game.
 	* ``remove [the] mini game %string%`` - Delete a mini game.
 	* ``make %player% join team %string% from %string%`` - Make join a player a team.
