@@ -1,3 +1,5 @@
+Catergory | Syntax | Explain | Example
+------------ | ------------- | ------------- | -------------
 Events | evt "team won points" | When a team won points | 
 Events | evt "team lost points" | When a team lost points | 
 Events | evt "team's points reset" | When a team has reset points | 
