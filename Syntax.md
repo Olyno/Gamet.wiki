@@ -24,7 +24,6 @@ Effects | remove %integer% point[s] from [the] team %string% from %string% | Rem
 Effects | reset point[s] for [the] team %string% from %string% | Reset points for a team | reset points for the team "Blue" from "Test"
 Effects | set spawn of [the] team %string% from [the mini game] %string% to %location% | Set spawn of a team | 
 Effects | set spawn of [the mini game] %string% to %location% | Set spawn of a mini-game | 
-Conditions/Expressions | [the] mini game of %player% | Set a variable to a team | the mini game of player
 Conditions/Expressions | number of points of [the] team %string% from %string% | Number of point of a team | if number of points of team "Blue" from "Test" = 5
 Conditions/Expressions | [the] team of %player% from [the mini game] %string% | Team of player | if team of %player% from "Test" is "Blue"
 Conditions/Expressions | spawn of [the] team %string% from [the mini game] %string% | Spawn of a team | if spawn of the team "Blue" from "Test" is location(0, 0, 0, world)
