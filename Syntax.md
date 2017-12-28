@@ -5,7 +5,7 @@ Other syntax will arrive along the way.
 Category | Syntax | Explains | Example
 ------------ | ------------- | ------------- | -------------
 Events | evt "team won points" | When a team won points | 
- | evt "team lost points" | When a team lost points | 
+Events | evt "team lost points" | When a team lost points | 
        | evt "team's points reset" | When a team has reset points | 
        | evt "mini game created" | When a mini created | 
        | evt "mini game created" | When a mini game deleted | 
