@@ -1,5 +1,10 @@
 Other syntax will arrive along the way. 
 
+Category | Syntax | Example
+------------ | -------------
+Events | evt "team won points" | 
+  | evt "team lost points" | 
+
 * **__Events:__**
     * ``evt "team won points"`` - When a team won points.
     * ``evt "team lost points"`` - When a team lost points.
