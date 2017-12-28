@@ -13,3 +13,16 @@ command /test:
 			send "bad"
 		make player join team "red" of "test"
 ```
+
+## V2
+
+```Lua
+command /test:
+	trigger:
+		create a mini game named "Test" with min 2 max 4
+		create a team named "Blue" with min 1 max 1 for mini game "Test"
+		make player join team "Blue" from "Test"
+		set {_playerteam} to team of player from "Test"
+		send "Team of player : %{_playerteam}%"
+		send "ok" to console
+```
