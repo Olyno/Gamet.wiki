@@ -3,7 +3,7 @@ Other syntax will arrive along the way.
 ## Syntax
 
 Category | Syntax | Example
------------- | -------------
+------------ | ------------- | -------------
 Events | evt "team won points" | 
   | evt "team lost points" | 
 
