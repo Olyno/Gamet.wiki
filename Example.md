@@ -14,7 +14,7 @@ command /test:
 		make player join team "red" of "test"
 ```
 
-## V2
+## V1.1
 
 ```Lua
 command /test:
