@@ -22,11 +22,13 @@ Effects | make %player% leave [the] mini game %string% | Make leave a player fro
 Effects | add %integer% point[s] for [the] team %string% from %string% | Add points for a team | add 5 points for the team "Blue" from "Test"
 Effects | remove %integer% point[s] from [the] team %string% from %string% | Remove points from a team | remove 5 points from the team "Blue" from "Test"
 Effects | reset point[s] for [the] team %string% from %string% | Reset points for a team | reset points for the team "Blue" from "Test"
+Effects | set spawn of [the] team %string% from [the mini game] %string% to %location% | Set spawn of a team | 
+Effects | set spawn of [the mini game] %string% to %location% | Set spawn of a mini-game | 
 Conditions/Expressions | [the] mini game of %player% | Set a variable to a team | the mini game of player
 Conditions/Expressions | number of points of [the] team %string% from %string% | Number of point of a team | if number of points of team "Blue" from "Test" = 5
 Conditions/Expressions | [the] team of %player% from [the mini game] %string% | Team of player | if team of %player% from "Test" is "Blue"
-Conditions/Expressions | [the] mini game of %player% | Minis-game of player | if mini game of %player% is "Test"
-Conditions/Expressions | [the] mini game of %player% | Minis-game of player | if mini game of %player% is "Test"
+Conditions/Expressions | spawn of [the] team %string% from [the mini game] %string% | Spawn of a team | if spawn of the team "Blue" from "Test" is location(0, 0, 0, world)
+Conditions/Expressions | spawn of [the mini game] %string% | Spawn of a mini-game | if spawn of "Test" is location(0, 0, 0, world)
 Expressions | [a] random team from %string% | Set a variable to a random team | set {_random} to a random team from "Test"
 Loop | all players from team %string% of %string% | All players in a team | loop all players from team "Blue" of "Test"
 Loop | all players from %string% | All players in a mini-game | loop all players from "Test"
