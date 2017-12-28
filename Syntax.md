@@ -26,5 +26,5 @@ Expressions | [the] mini game of %player% | Set a variable to a team |
 Expressions | random team from %string% | Set a variable to a random team | 
 Conditions | [the] team of %player% from [the mini game] %string% | Check if a player is in a team | 
 Conditions | [the] mini game of %player% | Check if a player is in a mini game | 
-Conditions | number of points of [the] team %string% from %string% (=|<|>|>=|<=|!=) %integer% | Check if a player is in a mini game | 
+Conditions | number of points of [the] team %string% from %string% (= or < or > or >= or <= or !=) %integer% | Check if a player is in a mini game | 
 Loop | all players from team %string% of %string% | All players in a team | 
