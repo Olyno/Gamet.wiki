@@ -1,5 +1,6 @@
 Other syntax will arrive along the way. 
 
+## Syntax
 
 Category | Syntax | Example
 ------------ | -------------
