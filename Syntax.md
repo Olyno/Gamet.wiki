@@ -5,16 +5,17 @@ Other syntax will arrive along the way.
 Category | Syntax | Explains | Example
 ------------ | ------------- | ------------- | -------------
 Events | evt "team won points" | When a team won points | 
-. | evt "team lost points" | When a team lost points | 
-. | evt "team's points reset" | When a team has reset points | 
-. | evt "mini game created" | When a mini created | 
-. | evt "mini game created" | When a mini game deleted | 
-. | evt "team created" | When a team created | 
-. | evt "team deleted" | When a team deleted | 
-. | evt "player joined team" | When a player joined team | 
-. | evt "player left team" | When a player left team | 
-. | evt "player joined mini game" | When a player joined a mini game | 
-. | evt "player left mini game" | When a player left a mini game | 
+Events | evt "team won points" | When a team won points | 
+Events | evt "team lost points" | When a team lost points | 
+Events | evt "team's points reset" | When a team has reset points | 
+Events | evt "mini game created" | When a mini created | 
+Events | evt "mini game created" | When a mini game deleted | 
+Events | evt "team created" | When a team created | 
+Events | evt "team deleted" | When a team deleted | 
+Events | evt "player joined team" | When a player joined team | 
+Events | evt "player left team" | When a player left team | 
+Events | evt "player joined mini game" | When a player joined a mini game | 
+Events | evt "player left mini game" | When a player left a mini game | 
 Effects | create [a] team named %string% with min[imum] [player] %integer% max[imum] [player] %integer% for mini game %string% | Create a Team | 
         | evt "team lost points" | 
         | evt "team lost points" | 
