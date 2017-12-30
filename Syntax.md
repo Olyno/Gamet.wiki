@@ -1,6 +1,6 @@
 <details>
   <summary>Test</summary>
-  It's a test !
+  <pre>It's a test !<pre>
 </details>
 
 Catergory | Syntax | Explain | Example
