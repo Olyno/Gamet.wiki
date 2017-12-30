@@ -1,3 +1,8 @@
+<details>
+  <summary>Test</summary>
+  It's a test !
+</details>
+
 Catergory | Syntax | Explain | Example
 ------------ | ------------- | ------------- | -------------
 Events | evt "team won points" | When a team won points | 
