@@ -1,13 +1,3 @@
-<table>
-    <tbody>
-        <tr>
-            <th>
-                test
-            </th>
-        </tr>
-    </tbody>
-</table>
-
 Catergory | Syntax | Explain | Example
 ------------ | ------------- | ------------- | -------------
 Events | evt "team won points" | When a team won points | 
