@@ -7,6 +7,8 @@ When a team won points.
 <details>
     <summary>Syntax</summary>
     <pre>evt "team won points"</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>Nothing</pre>
 </details>
@@ -29,6 +31,8 @@ When a team lost point(s).
 <details>
     <summary>Syntax</summary>
     <pre>evt "team lost points"</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>Nothing</pre>
 </details>
@@ -51,6 +55,8 @@ When a team has reset points.
 <details>
     <summary>Syntax</summary>
     <pre>evt "team's points reset"</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>Nothing</pre>
 </details>
@@ -73,6 +79,8 @@ When a mini is created.
 <details>
     <summary>Syntax</summary>
     <pre>evt "mini game created"</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>Nothing</pre>
 </details>
@@ -95,6 +103,8 @@ When a mini-game is deleted.
 <details>
     <summary>Syntax</summary>
     <pre>evt "mini game deleted"</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>Nothing</pre>
 </details>
@@ -117,6 +127,8 @@ When a team is created.
 <details>
     <summary>Syntax</summary>
     <pre>evt "team created"</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>Nothing</pre>
 </details>
@@ -139,6 +151,8 @@ When a team is deleted.
 <details>
     <summary>Syntax</summary>
     <pre>evt "team deleted"</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>Nothing</pre>
 </details>
@@ -161,6 +175,8 @@ When a player has joined team.
 <details>
     <summary>Syntax</summary>
     <pre>evt "player joined team"</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>Nothing</pre>
 </details>
@@ -183,6 +199,8 @@ When a player left team.
 <details>
     <summary>Syntax</summary>
     <pre>evt "player left team"</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>Nothing</pre>
 </details>
@@ -205,6 +223,8 @@ When a player joined a mini game.
 <details>
     <summary>Syntax</summary>
     <pre>evt "player joined mini game"</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>Nothing</pre>
 </details>
@@ -227,6 +247,8 @@ When a player left a mini game.
 <details>
     <summary>Syntax</summary>
     <pre>evt "player left mini game"</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>Nothing</pre>
 </details>
@@ -251,6 +273,8 @@ Create a mini-game.
 <details>
     <summary>Syntax</summary>
     <pre>create [a] mini game named %string% with min[imum] [player] %integer% max[imum] [player] %integer%</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>create mini game named "Test" with minimum player 10 maximum player 20</pre>
 </details>
@@ -273,6 +297,8 @@ Delete a mini-game.
 <details>
     <summary>Syntax</summary>
     <pre>remove [the] mini game %string%</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>remove the mini game "Test"</pre>
 </details>
@@ -295,6 +321,8 @@ Create a team for a mini-game.
 <details>
     <summary>Syntax</summary>
     <pre>create [a] team named %string% with min[imum] [player] %integer% max[imum] [player] %integer% for mini game %string%</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>create team named "Blue" with minimum player 2 maximum player 4 for mini game "Test"</pre>
 </details>
@@ -317,6 +345,8 @@ Remove a team from a mini-game.
 <details>
     <summary>Syntax</summary>
     <pre>remove [the] team named %string% from [the] mini game %string%</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>remove team named "Blue" from mini game "Test"</pre>
 </details>
@@ -339,6 +369,8 @@ Make join a player the team of a mini-game.
 <details>
     <summary>Syntax</summary>
     <pre>make %player% join team %string% from %string%</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>make player join team "Blue" from "Test"</pre>
 </details>
@@ -361,6 +393,8 @@ Make leave a player a team from a mini-game.
 <details>
     <summary>Syntax</summary>
     <pre>make %player% leave team %string% from %string%</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>make player leave team "Blue" from "Test"</pre>
 </details>
@@ -383,6 +417,8 @@ Make join a player from a mini game of a mini-game.
 <details>
     <summary>Syntax</summary>
     <pre>make %player% join [the] mini game %string%</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>make player join the mini game "Test"</pre>
 </details>
@@ -405,6 +441,8 @@ Make leave a player from a mini game.
 <details>
     <summary>Syntax</summary>
     <pre>make %player% leave [the] mini game %string%</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>make player leave the mini game "Test"</pre>
 </details>
@@ -427,6 +465,8 @@ Add points for a team of a mini game.
 <details>
     <summary>Syntax</summary>
     <pre>add %integer% point[s] for [the] team %string% from %string%</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>add 5 points for the team "Blue" from "Test"</pre>
 </details>
@@ -449,6 +489,8 @@ Remove points from a team of a mini game.
 <details>
     <summary>Syntax</summary>
     <pre>remove %integer% point[s] from [the] team %string% from %string%</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>remove 5 points from the team "Blue" from "Test"</pre>
 </details>
@@ -471,6 +513,8 @@ Reset points for a team of a mini game.
 <details>
     <summary>Syntax</summary>
     <pre>reset point[s] for [the] team %string% from %string%</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>reset points for the team "Blue" from "Test"</pre>
 </details>
@@ -493,6 +537,8 @@ Set spawn of a team of a mini game.
 <details>
     <summary>Syntax</summary>
     <pre>set spawn of [the] team %string% from [the mini game] %string% to %location%</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>Nothing</pre>
 </details>
@@ -515,6 +561,8 @@ Set spawn of a mini-game.
 <details>
     <summary>Syntax</summary>
     <pre>set spawn of [the mini game] %string% to %location%</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>Nothing</pre>
 </details>
@@ -539,6 +587,8 @@ Number of point of a team of a mini game.
 <details>
     <summary>Syntax</summary>
     <pre>number of points of [the] team %string% from %string%</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>if number of points of team "Blue" from "Test" = 5</pre>
 </details>
@@ -561,6 +611,8 @@ Team of player of a mini game.
 <details>
     <summary>Syntax</summary>
     <pre>[the] team of %player% from [the mini game] %string%</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>if team of %player% from "Test" is "Blue"</pre>
 </details>
@@ -583,6 +635,8 @@ Spawn of a team of a mini game.
 <details>
     <summary>Syntax</summary>
     <pre>spawn of [the] team %string% from [the mini game] %string%</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>if spawn of the team "Blue" from "Test" is location(0, 0, 0, world)</pre>
 </details>
@@ -605,6 +659,8 @@ Spawn of a mini-game.
 <details>
     <summary>Syntax</summary>
     <pre>spawn of [the mini game] %string%</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>if spawn of "Test" is location(0, 0, 0, world)</pre>
 </details>
@@ -629,6 +685,8 @@ Set a variable to a random team.
 <details>
     <summary>Syntax</summary>
     <pre>[a] random team from %string%</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>set {_random} to a random team from "Test"</pre>
 </details>
@@ -651,6 +709,8 @@ Set a variable to a random team.
 <details>
     <summary>Syntax</summary>
     <pre>[a] random team from %string%</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>if number of points of team "Blue" from "Test" = 5</pre>
 </details>
@@ -675,6 +735,8 @@ All players of a team of a mini game.
 <details>
     <summary>Syntax</summary>
     <pre>all players from team %string% of %string%</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>loop all players from team "Blue" of "Test"</pre>
 </details>
@@ -697,6 +759,8 @@ All players of a mini game.
 <details>
     <summary>Syntax</summary>
     <pre>all players from %string%</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>loop all players from "Test"</pre>
 </details>
@@ -719,6 +783,8 @@ All teams of a mini game.
 <details>
     <summary>Syntax</summary>
     <pre>all team[s] from %string%</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>loop all teams from "Test"</pre>
 </details>
@@ -741,6 +807,8 @@ All mini game.
 <details>
     <summary>Syntax</summary>
     <pre>all mini[s][-]game[s]</pre>
+</details>
+<details>    
     <summary>Example</summary>
     <pre>loop all minis-games</pre>
 </details>
