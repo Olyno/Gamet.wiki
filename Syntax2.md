@@ -1,4 +1,4 @@
-###### Events
+<h2>Events</h2>
 
 ##On team won points
 
@@ -275,7 +275,7 @@ When a player left a mini game.
     </tbody>
 </table>
 
-###### Effects
+<h2>Effects</h2>
 
 ##Create a mini game
 
@@ -602,7 +602,7 @@ Set spawn of a mini-game.
     </tbody>
 </table>
 
-###### Conditions/Expressions
+<h2>Conditions/Expressions</h2>
 
 ##Number of point of a team
 
@@ -704,7 +704,7 @@ Spawn of a mini-game.
     </tbody>
 </table>
 
-###### Expressions
+<h2>Expressions</h2>
 
 ##Random team
 
@@ -756,7 +756,7 @@ Set a variable to a random team.
     </tbody>
 </table>
 
-###### Loops
+<h2>Loops</h2>
 
 ##All players of a team
 
