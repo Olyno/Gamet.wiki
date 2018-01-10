@@ -572,7 +572,7 @@ Set spawn of a team of a mini game.
             <th>
                 <div title="Since which version it was added.">Since</div>
             </th>
-            <td>1.0</td>
+            <td>1.1</td>
         </tr>
     </tbody>
 </table>
@@ -597,7 +597,7 @@ Set spawn of a mini-game.
             <th>
                 <div title="Since which version it was added.">Since</div>
             </th>
-            <td>1.0</td>
+            <td>1.1</td>
         </tr>
     </tbody>
 </table>
@@ -674,7 +674,7 @@ Spawn of a team of a mini game.
             <th>
                 <div title="Since which version it was added.">Since</div>
             </th>
-            <td>1.0</td>
+            <td>1.1</td>
         </tr>
     </tbody>
 </table>
@@ -699,7 +699,7 @@ Spawn of a mini-game.
             <th>
                 <div title="Since which version it was added.">Since</div>
             </th>
-            <td>1.0</td>
+            <td>1.1</td>
         </tr>
     </tbody>
 </table>
