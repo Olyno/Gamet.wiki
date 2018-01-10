@@ -1,6 +1,6 @@
 <h2>Events</h2>
 
-##On team won points
+<h3>On team won points</h3>
 
 When a team won points.
 
@@ -25,7 +25,7 @@ When a team won points.
     </tbody>
 </table>
 
-##On team lost point(s)
+<h3>On team lost point(s)</h3>
 
 When a team lost point(s).
 
@@ -50,7 +50,7 @@ When a team lost point(s).
     </tbody>
 </table>
 
-##On team's points reset
+<h3>On team's points reset</h3>
 
 When a team has reset points.
 
@@ -75,7 +75,7 @@ When a team has reset points.
     </tbody>
 </table>
 
-##On mini game created
+<h3>On mini game created</h3>
 
 When a mini is created.
 
@@ -100,7 +100,7 @@ When a mini is created.
     </tbody>
 </table>
 
-##On mini game deleted
+<h3>On mini game deleted</h3>
 
 When a mini-game is deleted.
 
@@ -125,7 +125,7 @@ When a mini-game is deleted.
     </tbody>
 </table>
 
-##On team is created
+<h3>On team is created</h3>
 
 When a team is created.
 
@@ -150,7 +150,7 @@ When a team is created.
     </tbody>
 </table>
 
-##On team is deleted
+<h3>On team is deleted</h3>
 
 When a team is deleted.
 
@@ -175,7 +175,7 @@ When a team is deleted.
     </tbody>
 </table>
 
-##On player join a team
+<h3>On player join a team</h3>
 
 When a player has joined team.
 
@@ -200,7 +200,7 @@ When a player has joined team.
     </tbody>
 </table>
 
-##On player left a team
+<h3>On player left a team</h3>
 
 When a player left team.
 
@@ -225,7 +225,7 @@ When a player left team.
     </tbody>
 </table>
 
-##On player has joined a mini-game
+<h3>On player has joined a mini-game</h3>
 
 When a player joined a mini game.
 
@@ -250,7 +250,7 @@ When a player joined a mini game.
     </tbody>
 </table>
 
-##On player left a mini-game
+<h3>On player left a mini-game</h3>
 
 When a player left a mini game.
 
@@ -277,7 +277,7 @@ When a player left a mini game.
 
 <h2>Effects</h2>
 
-##Create a mini game
+<h3>Create a mini game</h3>
 
 Create a mini-game.
 
@@ -302,7 +302,7 @@ Create a mini-game.
     </tbody>
 </table>
 
-##Delete a mini game
+<h3>Delete a mini game</h3>
 
 Delete a mini-game.
 
@@ -327,7 +327,7 @@ Delete a mini-game.
     </tbody>
 </table>
 
-##Create a Team
+<h3>Create a Team</h3>
 
 Create a team for a mini-game.
 
@@ -352,7 +352,7 @@ Create a team for a mini-game.
     </tbody>
 </table>
 
-##Remove a Team
+<h3>Remove a Team</h3>
 
 Remove a team from a mini-game.
 
@@ -377,7 +377,7 @@ Remove a team from a mini-game.
     </tbody>
 </table>
 
-##Make join a player a team
+<h3>Make join a player a team</h3>
 
 Make join a player the team of a mini-game.
 
@@ -402,7 +402,7 @@ Make join a player the team of a mini-game.
     </tbody>
 </table>
 
-##Make leave a player a team
+<h3>Make leave a player a team</h3>
 
 Make leave a player a team from a mini-game.
 
@@ -427,7 +427,7 @@ Make leave a player a team from a mini-game.
     </tbody>
 </table>
 
-##Make join a player from a mini game
+<h3>Make join a player from a mini game</h3>
 
 Make join a player from a mini game of a mini-game.
 
@@ -452,7 +452,7 @@ Make join a player from a mini game of a mini-game.
     </tbody>
 </table>
 
-##Make leave a player from mini game
+<h3>Make leave a player from mini game</h3>
 
 Make leave a player from a mini game.
 
@@ -477,7 +477,7 @@ Make leave a player from a mini game.
     </tbody>
 </table>
 
-##Add points for a team
+<h3>Add points for a team</h3>
 
 Add points for a team of a mini game.
 
@@ -502,7 +502,7 @@ Add points for a team of a mini game.
     </tbody>
 </table>
 
-##Remove points from a team
+<h3>Remove points from a team</h3>
 
 Remove points from a team of a mini game.
 
@@ -527,7 +527,7 @@ Remove points from a team of a mini game.
     </tbody>
 </table>
 
-##Reset points for a team
+<h3>Reset points for a team</h3>
 
 Reset points for a team of a mini game.
 
@@ -552,7 +552,7 @@ Reset points for a team of a mini game.
     </tbody>
 </table>
 
-##Set spawn of a team
+<h3>Set spawn of a team</h3>
 
 Set spawn of a team of a mini game.
 
@@ -577,7 +577,7 @@ Set spawn of a team of a mini game.
     </tbody>
 </table>
 
-##Set spawn of a mini-game
+<h3>Set spawn of a mini-game</h3>
 
 Set spawn of a mini-game.
 
@@ -604,7 +604,7 @@ Set spawn of a mini-game.
 
 <h2>Conditions/Expressions</h2>
 
-##Number of point of a team
+<h3>Number of point of a team</h3>
 
 Number of point of a team of a mini game.
 
@@ -629,7 +629,7 @@ Number of point of a team of a mini game.
     </tbody>
 </table>
 
-##Team of player
+<h3>Team of player</h3>
 
 Team of player of a mini game.
 
@@ -654,7 +654,7 @@ Team of player of a mini game.
     </tbody>
 </table>
 
-##Spawn of a team
+<h3>Spawn of a team</h3>
 
 Spawn of a team of a mini game.
 
@@ -679,7 +679,7 @@ Spawn of a team of a mini game.
     </tbody>
 </table>
 
-##Spawn of a mini-game
+<h3>Spawn of a mini-game</h3>
 
 Spawn of a mini-game.
 
@@ -706,7 +706,7 @@ Spawn of a mini-game.
 
 <h2>Expressions</h2>
 
-##Random team
+<h3>Random team</h3>
 
 Set a variable to a random team.
 
@@ -731,7 +731,7 @@ Set a variable to a random team.
     </tbody>
 </table>
 
-##Random team
+<h3>Random team</h3>
 
 Set a variable to a random team.
 
@@ -758,7 +758,7 @@ Set a variable to a random team.
 
 <h2>Loops</h2>
 
-##All players of a team
+<h3>All players of a team</h3>
 
 All players of a team of a mini game.
 
@@ -783,7 +783,7 @@ All players of a team of a mini game.
     </tbody>
 </table>
 
-##All players of a team
+<h3>All players of a team</h3>
 
 All players of a mini game.
 
@@ -808,7 +808,7 @@ All players of a mini game.
     </tbody>
 </table>
 
-##All teams
+<h3>All teams</h3>
 
 All teams of a mini game.
 
@@ -833,7 +833,7 @@ All teams of a mini game.
     </tbody>
 </table>
 
-##All mini games
+<h3>All mini games</h3>
 
 All mini game.
 
