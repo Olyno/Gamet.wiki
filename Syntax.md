@@ -358,7 +358,7 @@ Remove a team from a mini-game.
 
 <details>
     <summary>Syntax</summary>
-    <pre>remove [the] team named %string% from [the] mini game %string%</pre>
+    <pre>remove [[the] team] named %string% from [the] mini game %string%</pre>
 </details>
 
 <details>
@@ -377,13 +377,113 @@ Remove a team from a mini-game.
     </tbody>
 </table>
 
+<h3>The minimum of player in mini game</h3>
+
+Set the minimum of player of a mini game.
+
+<details>
+    <summary>Syntax</summary>
+    <pre>set [the] min[imum] [of] player (from|of) [[the] mini[s](-| )game[s]] %string% to %integer%</pre>
+</details>
+
+<details>
+    <summary>Example</summary>
+    <pre>set minimum of player to 2 of "Test"</pre>
+</details>
+
+<table>
+    <tbody>
+        <tr>
+            <th>
+                <div title="Since which version it was added.">Since</div>
+            </th>
+            <td>1.2</td>
+        </tr>
+    </tbody>
+</table>
+
+<h3>The maxnimum of player in mini game</h3>
+
+Set the maximum of player of a mini game.
+
+<details>
+    <summary>Syntax</summary>
+    <pre>set [the] max[imum] [of] player (from|of) [[the] mini[s](-| )game[s]] %string% to %integer%</pre>
+</details>
+
+<details>
+    <summary>Example</summary>
+    <pre>set maximum of player to 6 of "Test"</pre>
+</details>
+
+<table>
+    <tbody>
+        <tr>
+            <th>
+                <div title="Since which version it was added.">Since</div>
+            </th>
+            <td>1.2</td>
+        </tr>
+    </tbody>
+</table>
+
+<h3>Set the minimum of player of a team from a mini game</h3>
+
+Set the minimum of player of a team from a mini game.
+
+<details>
+    <summary>Syntax</summary>
+    <pre>set [the] min[imum] [of] player (of|from) %string% (from|of) [[the] mini[s](-| )game[s]] %string% to %integer%</pre>
+</details>
+
+<details>
+    <summary>Example</summary>
+    <pre>set minimum of player of "Blue" from "Test" to 2</pre>
+</details>
+
+<table>
+    <tbody>
+        <tr>
+            <th>
+                <div title="Since which version it was added.">Since</div>
+            </th>
+            <td>1.2</td>
+        </tr>
+    </tbody>
+</table>
+
+<h3>Set the maximum of player of a team from a mini game</h3>
+
+Set the maximum of player of a team from a mini game.
+
+<details>
+    <summary>Syntax</summary>
+    <pre>set [the] max[imum] [of] player (of|from) %string% (from|of) [[the] mini[s](-| )game[s]] %string% to %integer%</pre>
+</details>
+
+<details>
+    <summary>Example</summary>
+    <pre>set maximum of player of "Blue" from "Test" to 6</pre>
+</details>
+
+<table>
+    <tbody>
+        <tr>
+            <th>
+                <div title="Since which version it was added.">Since</div>
+            </th>
+            <td>1.2</td>
+        </tr>
+    </tbody>
+</table>
+
 <h3>Make join a player a team</h3>
 
 Make join a player the team of a mini-game.
 
 <details>
     <summary>Syntax</summary>
-    <pre>make %player% join team %string% from %string%</pre>
+    <pre>make %player% join [[the] team] %string% from [[the] mini[s](-| )game[s]] %string%</pre>
 </details>
 
 <details>
@@ -408,7 +508,7 @@ Make leave a player a team from a mini-game.
 
 <details>
     <summary>Syntax</summary>
-    <pre>make %player% leave team %string% from %string%</pre>
+    <pre>make %player% leave [[the] team] %string% from [[the] mini[s](-| )game[s]] %string%</pre>
 </details>
 
 <details>
@@ -483,7 +583,7 @@ Add points for a team of a mini game.
 
 <details>
     <summary>Syntax</summary>
-    <pre>add %integer% point[s] for [the] team %string% from %string%</pre>
+    <pre>add %integer% point[s] for [[[the] team]] %string% (from|of) [[the] mini[s](-| )game[s]] %string%</pre>
 </details>
 
 <details>
@@ -508,7 +608,7 @@ Remove points from a team of a mini game.
 
 <details>
     <summary>Syntax</summary>
-    <pre>remove %integer% point[s] from [the] team %string% from %string%</pre>
+    <pre>remove %integer% point[s] from [[[the] team]] %string% (from|of) [[the] mini[s](-| )game[s]] %string%</pre>
 </details>
 
 <details>
@@ -533,7 +633,7 @@ Reset points for a team of a mini game.
 
 <details>
     <summary>Syntax</summary>
-    <pre>reset point[s] for [the] team %string% from %string%</pre>
+    <pre>reset point[s] for [[[the] team]] %string% (from|of) [[the] mini[s](-| )game[s]] %string%</pre>
 </details>
 
 <details>
@@ -558,7 +658,7 @@ Set spawn of a team of a mini game.
 
 <details>
     <summary>Syntax</summary>
-    <pre>set spawn of [the] team %string% from [the mini game] %string% to %location%</pre>
+    <pre>set spawn of [[the] team] %string% from [[the] mini game] %string% to %location%</pre>
 </details>
 
 <details>
@@ -583,7 +683,7 @@ Set spawn of a mini-game.
 
 <details>
     <summary>Syntax</summary>
-    <pre>set spawn of [the mini game] %string% to %location%</pre>
+    <pre>set spawn of [[the] mini game] %string% to %location%</pre>
 </details>
 
 <details>
@@ -610,7 +710,7 @@ Number of point of a team of a mini game.
 
 <details>
     <summary>Syntax</summary>
-    <pre>number of points of [the] team %string% from %string%</pre>
+    <pre>number of points of [[the] team] %string% from [[the] mini[s](-| )game[s]] %string%</pre>
 </details>
 
 <details>
@@ -635,7 +735,7 @@ Team of player of a mini game.
 
 <details>
     <summary>Syntax</summary>
-    <pre>[the] team of %player% from [the mini game] %string%</pre>
+    <pre>[[the] team] of %player% from [[the] mini game] %string%</pre>
 </details>
 
 <details>
@@ -660,7 +760,7 @@ Spawn of a team of a mini game.
 
 <details>
     <summary>Syntax</summary>
-    <pre>spawn of [the] team %string% from [the mini game] %string%</pre>
+    <pre>spawn of [[the] team] %string% from [[the] mini game] %string%</pre>
 </details>
 
 <details>
@@ -685,7 +785,7 @@ Spawn of a mini-game.
 
 <details>
     <summary>Syntax</summary>
-    <pre>spawn of [the mini game] %string%</pre>
+    <pre>spawn of [[the] mini game] %string%</pre>
 </details>
 
 <details>
@@ -712,7 +812,7 @@ Set a variable to a random team.
 
 <details>
     <summary>Syntax</summary>
-    <pre>[a] random team from %string%</pre>
+    <pre>[a] random team from [[the] mini[s](-| )game[s]] %string%</pre>
 </details>
 
 <details>
@@ -737,7 +837,7 @@ Set a variable to a random team.
 
 <details>
     <summary>Syntax</summary>
-    <pre>[a] random team from %string%</pre>
+    <pre>[a] random team from [[the] mini[s](-| )game[s]] %string%</pre>
 </details>
 
 <details>
@@ -764,7 +864,7 @@ All players of a team of a mini game.
 
 <details>
     <summary>Syntax</summary>
-    <pre>all players from team %string% of %string%</pre>
+    <pre>all players from [[the] team] %string% of %string%</pre>
 </details>
 
 <details>
@@ -789,7 +889,7 @@ All players of a mini game.
 
 <details>
     <summary>Syntax</summary>
-    <pre>all players from %string%</pre>
+    <pre>all players from [[the] mini[s](-| )game[s]] %string%</pre>
 </details>
 
 <details>
@@ -814,7 +914,7 @@ All teams of a mini game.
 
 <details>
     <summary>Syntax</summary>
-    <pre>all team[s] from %string%</pre>
+    <pre>all team[s] from [[the] mini[s](-| )game[s]] %string%</pre>
 </details>
 
 <details>
