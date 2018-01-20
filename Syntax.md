@@ -175,6 +175,98 @@ When a team is deleted.
     </tbody>
 </table>
 
+When the minimum player is set in mini-game.
+
+<details>
+    <summary>Syntax</summary>
+    <pre>evt "minimum player set in mini-game"</pre>
+</details>
+
+<details>
+    <summary>Example</summary>
+    <pre>Nothing</pre>
+</details>
+
+<table>
+    <tbody>
+        <tr>
+            <th>
+                <div title="Since which version it was added.">Since</div>
+            </th>
+            <td>1.2</td>
+        </tr>
+    </tbody>
+</table>
+
+When the maximum player is set in mini-game.
+
+<details>
+    <summary>Syntax</summary>
+    <pre>evt "maximum player set in mini-game"</pre>
+</details>
+
+<details>
+    <summary>Example</summary>
+    <pre>Nothing</pre>
+</details>
+
+<table>
+    <tbody>
+        <tr>
+            <th>
+                <div title="Since which version it was added.">Since</div>
+            </th>
+            <td>1.2</td>
+        </tr>
+    </tbody>
+</table>
+
+When the minimum player set in team.
+
+<details>
+    <summary>Syntax</summary>
+    <pre>evt "minimum player set in team"</pre>
+</details>
+
+<details>
+    <summary>Example</summary>
+    <pre>Nothing</pre>
+</details>
+
+<table>
+    <tbody>
+        <tr>
+            <th>
+                <div title="Since which version it was added.">Since</div>
+            </th>
+            <td>1.2</td>
+        </tr>
+    </tbody>
+</table>
+
+When the maximum player set in team.
+
+<details>
+    <summary>Syntax</summary>
+    <pre>evt "maximum player set in team"</pre>
+</details>
+
+<details>
+    <summary>Example</summary>
+    <pre>Nothing</pre>
+</details>
+
+<table>
+    <tbody>
+        <tr>
+            <th>
+                <div title="Since which version it was added.">Since</div>
+            </th>
+            <td>1.2</td>
+        </tr>
+    </tbody>
+</table>
+
 <h3>On player join a team</h3>
 
 When a player has joined team.
@@ -276,6 +368,31 @@ When a player left a mini game.
 </table>
 
 <h2>Effects</h2>
+
+<h3>Load mini game</h3>
+
+Load a mini-game.
+
+<details>
+    <summary>Syntax</summary>
+    <pre>load mini[s]( |-)game[s] [named] %string%</pre>
+</details>
+
+<details>
+    <summary>Example</summary>
+    <pre>load mini game named "Test"</pre>
+</details>
+
+<table>
+    <tbody>
+        <tr>
+            <th>
+                <div title="Since which version it was added.">Since</div>
+            </th>
+            <td>1.2</td>
+        </tr>
+    </tbody>
+</table>
 
 <h3>Create a mini game</h3>
 
