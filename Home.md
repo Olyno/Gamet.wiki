@@ -6,4 +6,4 @@ The path of the file : **"plugins/GameAPI"**
 
 Tested in version : 1.12.1
 
-Need : SkQuery, SkUtilities and MundoSk
+Need : SkUtilities, skript-mirror, skript-yaml and MundoSk
