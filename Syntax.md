@@ -283,12 +283,12 @@ Create a mini-game.
 
 <details>
     <summary>Syntax</summary>
-    <pre>create [a] mini game named %string% with min[imum] [player] %integer% max[imum] [player] %integer%</pre>
+    <pre>create [a] mini game named %string%</pre>
 </details>
 
 <details>
     <summary>Example</summary>
-    <pre>create mini game named "Test" with minimum player 10 maximum player 20</pre>
+    <pre>create mini game named "Test"</pre>
 </details>
 
 <table>
@@ -333,7 +333,7 @@ Create a team for a mini-game.
 
 <details>
     <summary>Syntax</summary>
-    <pre>create [a] team named %string% with min[imum] [player] %integer% max[imum] [player] %integer% for mini game %string%</pre>
+    <pre>create [a] team named %string% for [[the] mini[s](-| )game[s]] %string%</pre>
 </details>
 
 <details>
@@ -358,7 +358,7 @@ Remove a team from a mini-game.
 
 <details>
     <summary>Syntax</summary>
-    <pre>remove [[the] team] named %string% from [the] mini game %string%</pre>
+    <pre>remove [the] team named %string% from [[the] mini[s](-| )game[s]] %string%</pre>
 </details>
 
 <details>
