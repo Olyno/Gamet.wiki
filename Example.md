@@ -26,3 +26,17 @@ command /test:
 		send "Team of player : %{_playerteam}%"
 		send "ok" to console
 ```
+
+## V1.2
+
+```Lua
+command /ga:
+	trigger:
+		load minis-games named "Wesh"
+		create a mini game named "Wesh"
+		create a team named "Blue" for mini game "Wesh"
+		make player join team "Blue" from "Wesh"
+		set {_playerteam} to team of player from "Wesh"
+		send "Team of player : %{_playerteam}%"
+		send "ok" to console
+```
