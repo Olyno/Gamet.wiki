@@ -455,7 +455,7 @@ Create a team for a mini-game.
 
 <details>
     <summary>Example</summary>
-    <pre>create team named "Blue" with minimum player 2 maximum player 4 for mini game "Test"</pre>
+    <pre>create team named "Blue" for mini game "Test"</pre>
 </details>
 
 <table>
