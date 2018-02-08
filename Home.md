@@ -12,11 +12,11 @@ __Next version:__ 1.3
 
 __To do list__ :
 
-[ ] Catch area system
-[ ] Fix bugs
-[ ] Promotion video and logo
-[ ] Particules system (+ 1 addon)
-[ ] Optimization
-[ ] Add examples of real minis games
-[ ] Intelligent gui menu system (+ 1 addon)
-[ ] Optional addon system
+ - [ ] Catch area system
+ - [ ] Fix bugs
+ - [ ] Promotion video and logo
+ - [ ] Particules system (+ 1 addon)
+ - [ ] Optimization
+ - [ ] Add examples of real minis games
+ - [ ] Intelligent gui menu system (+ 1 addon)
+ - [ ] Optional addon system
