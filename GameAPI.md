@@ -12,6 +12,11 @@ __Next version:__ 1.3
 
 __To do list__ :
 
+ - [x] SkUtilities Yaml system to Skript-yaml system
+ - [x] Fix part of bugs
+ - [x] Goes from 2 files to 1 file
+ - [x] Remake syntax
+ - [x] Add examples in the wiki
  - [ ] Catch area system
  - [ ] Fix bugs
  - [ ] Promotion video and logo
