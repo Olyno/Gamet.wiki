@@ -763,7 +763,7 @@ Make join a player the team of a mini-game.
 
 <details>
     <summary>Example</summary>
-    Version 1.0, 1.3:
+    Version 1.0:
     <pre>make player join team "Blue" from "Test"</pre>
 </details>
 
@@ -805,7 +805,7 @@ Make leave a player a team from a mini-game.
 
 <details>
     <summary>Example</summary>
-    Version 1.0, 1.3:
+    Version 1.0:
     <pre>make player leave team "Blue" from "Test"</pre>
 </details>
 
@@ -847,7 +847,7 @@ Make join a player from a mini game of a mini-game.
 
 <details>
     <summary>Example</summary>
-    Version 1.0, 1.3:
+    Version 1.0:
     <pre>make player join the mini game "Test"</pre>
 </details>
 
@@ -1242,14 +1242,13 @@ Spawn of a team of a mini game.
     <pre>if spawn of the team "Blue" from "Test" is location(0, 0, 0, world)</pre>
     Version 1.3:
     <pre>set {_spawn::*} to spawn of the team "Blue" from "Test"
-    
-    {_spawn::1} = world
-    {_spawn::2} = x
-    {_spawn::3} = y
-    {_spawn::4} = z
-    {_spawn::5} = yaw
-    {_spawn::6} = pitch
-    </pre>
+
+{_spawn::1} = world
+{_spawn::2} = x
+{_spawn::3} = y
+{_spawn::4} = z
+{_spawn::5} = yaw
+{_spawn::6} = pitch</pre>
 </details>
 
 <table>
@@ -1330,41 +1329,18 @@ Spawn of a mini-game.
 
 <h3>Random team</h3>
 
-Set a variable to a random team.
-
-<details>
-    <summary>Syntax</summary>
-    <pre>[a] random team from [[the] mini[s](-| )game[s]] %string%</pre>
-</details>
-
-<details>
-    <summary>Example</summary>
-    <pre>set {_random} to a random team from "Test"</pre>
-</details>
-
-<table>
-    <tbody>
-        <tr>
-            <th>
-                <div title="Since which version it was added.">Since</div>
-            </th>
-            <td>1.0</td>
-        </tr>
-    </tbody>
-</table>
-
-<h3>Random team</h3>
-
 Get a random team.
 
 <details>
     <summary>Syntax</summary>
+    Version 1.0:
     <pre>[a] random team from [[the] mini[s](-| )game[s]] %string%</pre>
 </details>
 
 <details>
     <summary>Example</summary>
-    <pre>if number of points of team "Blue" from "Test" = 5</pre>
+    Version 1.0:
+    <pre>set {_randomteam} to random team from "Test"</pre>
 </details>
 
 <table>
@@ -1374,6 +1350,9 @@ Get a random team.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Expression</div>
+            </th>
         </tr>
     </tbody>
 </table>
