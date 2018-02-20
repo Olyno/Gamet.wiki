@@ -1295,12 +1295,12 @@ Spawn of a mini-game.
     Version 1.3:
     <pre>set {_spawn::*} to spawn of the team "Blue" from "Test"
     
-    {_spawn::1} = world
-    {_spawn::2} = x
-    {_spawn::3} = y
-    {_spawn::4} = z
-    {_spawn::5} = yaw
-    {_spawn::6} = pitch</pre>
+{_spawn::1} = world
+{_spawn::2} = x
+{_spawn::3} = y
+{_spawn::4} = z
+{_spawn::5} = yaw
+{_spawn::6} = pitch</pre>
 </details>
 
 <table>
