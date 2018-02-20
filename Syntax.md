@@ -1300,8 +1300,7 @@ Spawn of a mini-game.
     {_spawn::3} = y
     {_spawn::4} = z
     {_spawn::5} = yaw
-    {_spawn::6} = pitch
-    </pre>
+    {_spawn::6} = pitch</pre>
 </details>
 
 <table>
