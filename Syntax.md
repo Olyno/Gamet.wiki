@@ -21,6 +21,8 @@ When a team won points.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+        </tr>
+        <tr>
             <th>
                 <div title="test">Test</div>
             </th>
