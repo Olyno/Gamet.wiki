@@ -21,6 +21,9 @@ When a team won points.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Event</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -46,6 +49,9 @@ When a team lost point(s).
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Event</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -71,6 +77,9 @@ When a team has reset points.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Event</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -96,6 +105,9 @@ When a mini is created.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Event</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -121,6 +133,9 @@ When a mini-game is deleted.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Event</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -146,6 +161,9 @@ When a team is created.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Event</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -171,6 +189,9 @@ When a team is deleted.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Event</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -296,6 +317,9 @@ When a player has joined team.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Event</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -321,6 +345,9 @@ When a player left team.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Event</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -346,6 +373,9 @@ When a player joined a mini game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Event</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -371,6 +401,9 @@ When a player left a mini game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Event</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -411,7 +444,11 @@ Create a mini-game.
 
 <details>
     <summary>Syntax</summary>
+    Version 1.0:
     <pre>create [[the] mini[s](-| )game[s] [named]] %string%</pre>
+    Version 1.3:
+    <pre>create [[(a|the)] [team] [named] %-string% for] [[the] mini[s](-| )game[s] [named]] %string%</pre>
+    In this version, you can creae a team and a mini game with the same syntax.
 </details>
 
 <details>
@@ -435,9 +472,6 @@ Create a mini-game.
                 <div title="Update of this syntax at this version.">New syntax</div>
             </th>
             <td>1.3</td>
-            <th>
-                <div title="Now you can create a mini game and a team in the same syntax">create [[(a|the)] [team] [named] %-string% for] [[the] mini[s](-| )game[s] [named]] %string%</div>
-            </th>
             <th>
                 <div title="Type of this syntax.">Effect</div>
             </th>
@@ -479,7 +513,11 @@ Create a team for a mini-game.
 
 <details>
     <summary>Syntax</summary>
+    Version 1.0:
     <pre>create [a] team named %string% for [[the] mini[s](-| )game[s]] %string%</pre>
+    Version 1.3:
+    <pre>create [[(a|the)] [team] [named] %-string% for] [[the] mini[s](-| )game[s] [named]] %string%</pre>
+    In this version, you can create a team and a mini game with the same syntxa.
 </details>
 
 <details>
@@ -503,9 +541,6 @@ Create a team for a mini-game.
                 <div title="Update of this syntax at this version.">New syntax</div>
             </th>
             <td>1.3</td>
-            <th>
-                <div title="Now you can create a mini game and a team in the same syntax">create [[(a|the)] [team] [named] %-string% for] [[the] mini[s](-| )game[s] [named]] %string%</div>
-            </th>
             <th>
                 <div title="Type of this syntax.">Effect</div>
             </th>
@@ -551,11 +586,15 @@ Set the minimum of player of a mini game.
     <pre>set [the] min[imum] [of] player (from|of) [[the] mini[s](-| )game[s]] %string% to %integer%</pre>
     Version 1.3:
     <pre>[the] min[imum] [of] [player] [(of|from) [team] %-string%] (from|of) [[the] mini[s](-| )game[s]] %string%</pre>
+    In this version, you can set the minimum of player for the team and the mini game with the same syntax. Also, this syntax is a expression now.
 </details>
 
 <details>
     <summary>Example</summary>
+    Version 1.2:
     <pre>set minimum of player to 2 of "Test"</pre>
+    Version 1.3:
+    <pre>set the minimum of player of mini game "Test" to 6</pre>
 </details>
 
 <table>
@@ -581,13 +620,17 @@ Set the minimum of player of a mini game.
     </tbody>
 </table>
 
-<h3>The maxnimum of player in mini game</h3>
+<h3>The maximum of player in mini game</h3>
 
 Set the maximum of player of a mini game.
 
 <details>
     <summary>Syntax</summary>
+    Version 1.2:
     <pre>set [the] max[imum] [of] player (from|of) [[the] mini[s](-| )game[s]] %string% to %integer%</pre>
+    Version 1.3:
+    <pre>[the] max[imum] [of] [player] [(of|from) [team] %-string%] (from|of) [[the] mini[s](-| )game[s]] %string%</pre>
+    In this version, you can set the maximum of player for the team and the mini game with the same syntax. Also, this syntax is a expression now.
 </details>
 
 <details>
@@ -602,6 +645,15 @@ Set the maximum of player of a mini game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.2</td>
+        </tr>
+        <tr>
+            <th>
+                <div title="Update of this syntax at this version.">New syntax</div>
+            </th>
+            <td>1.3</td>
+            <th>
+                <div title="Type of this syntax.">Expression</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -638,6 +690,7 @@ Set the maximum of player of a team from a mini game.
 <details>
     <summary>Syntax</summary>
     <pre>set [the] max[imum] [of] player (of|from) %string% (from|of) [[the] mini[s](-| )game[s]] %string% to %integer%</pre>
+    In this version, you can set the maximum of player for the team and the mini game with the same syntax. Also, this syntax is a expression now.
 </details>
 
 <details>
