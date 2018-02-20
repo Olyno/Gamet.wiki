@@ -635,7 +635,10 @@ Set the maximum of player of a mini game.
 
 <details>
     <summary>Example</summary>
+    Version 1.2:
     <pre>set maximum of player to 6 of "Test"</pre>
+    Version 1.3:
+    <pre>set maximum of player of "Test" to 6</pre>
 </details>
 
 <table>
@@ -645,6 +648,9 @@ Set the maximum of player of a mini game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.2</td>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
         </tr>
         <tr>
             <th>
@@ -664,11 +670,16 @@ Set the minimum of player of a team from a mini game.
 
 <details>
     <summary>Syntax</summary>
+    Version 1.2:
     <pre>set [the] min[imum] [of] player (of|from) %string% (from|of) [[the] mini[s](-| )game[s]] %string% to %integer%</pre>
+    Version 1.3:
+    <pre>[the] min[imum] [of] [player] [(of|from) [team] %-string%] (from|of) [[the] mini[s](-| )game[s]] %string%</pre>
+    In this version, you can set the minimum of player for the team and the mini game with the same syntax. Also, this syntax is a expression now.
 </details>
 
 <details>
     <summary>Example</summary>
+    Version 1.2, 1.3:
     <pre>set minimum of player of "Blue" from "Test" to 2</pre>
 </details>
 
@@ -679,6 +690,18 @@ Set the minimum of player of a team from a mini game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.2</td>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
+        </tr>
+        <tr>
+            <th>
+                <div title="Update of this syntax at this version.">New syntax</div>
+            </th>
+            <td>1.3</td>
+            <th>
+                <div title="Type of this syntax.">Expression</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -689,12 +712,16 @@ Set the maximum of player of a team from a mini game.
 
 <details>
     <summary>Syntax</summary>
+    Version 1.2:
     <pre>set [the] max[imum] [of] player (of|from) %string% (from|of) [[the] mini[s](-| )game[s]] %string% to %integer%</pre>
+    Version 1.3:
+    <pre>[the] min[imum] [of] [player] [(of|from) [team] %-string%] (from|of) [[the] mini[s](-| )game[s]] %string%</pre>
     In this version, you can set the maximum of player for the team and the mini game with the same syntax. Also, this syntax is a expression now.
 </details>
 
 <details>
     <summary>Example</summary>
+    Version 1.2, 1.3
     <pre>set maximum of player of "Blue" from "Test" to 6</pre>
 </details>
 
@@ -705,6 +732,18 @@ Set the maximum of player of a team from a mini game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.2</td>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
+        </tr>
+        <tr>
+            <th>
+                <div title="Update of this syntax at this version.">New syntax</div>
+            </th>
+            <td>1.3</td>
+            <th>
+                <div title="Type of this syntax.">Expression</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -715,11 +754,16 @@ Make join a player the team of a mini-game.
 
 <details>
     <summary>Syntax</summary>
+    Version 1.0:
     <pre>make %player% join [[the] team] %string% from [[the] mini[s](-| )game[s]] %string%</pre>
+    Version 1.3:
+    <pre>make %players% join [[[the] team] %-string% (from|of)] [[the] mini[s](-| )game[s]] %string%</pre>
+    In this version, you can add the player in a team or mini game with the same syntax.
 </details>
 
 <details>
     <summary>Example</summary>
+    Version 1.0, 1.3:
     <pre>make player join team "Blue" from "Test"</pre>
 </details>
 
@@ -730,6 +774,18 @@ Make join a player the team of a mini-game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Expression</div>
+            </th>
+        </tr>
+        <tr>
+            <th>
+                <div title="Update of this syntax at this version.">New syntax</div>
+            </th>
+            <td>1.3</td>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -740,11 +796,16 @@ Make leave a player a team from a mini-game.
 
 <details>
     <summary>Syntax</summary>
+    Version 1.0:
     <pre>make %player% leave [[the] team] %string% from [[the] mini[s](-| )game[s]] %string%</pre>
+    Version 1.3:
+    <pre>make %player% leave [[[the] team] %-string% (from|of)] [[the] mini[s](-| )game[s]] %string%</pre>
+    In this version, you can remove a player from a team or a mini gae with the same syntax.
 </details>
 
 <details>
     <summary>Example</summary>
+    Version 1.0, 1.3:
     <pre>make player leave team "Blue" from "Test"</pre>
 </details>
 
@@ -755,6 +816,18 @@ Make leave a player a team from a mini-game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
+        </tr>
+        <tr>
+            <th>
+                <div title="Update of this syntax at this version.">New syntax</div>
+            </th>
+            <td>1.3</td>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -765,11 +838,16 @@ Make join a player from a mini game of a mini-game.
 
 <details>
     <summary>Syntax</summary>
+    Version 1.0:
     <pre>make %player% join [the] mini game %string%</pre>
+    Version 1.3:
+    <pre>make %players% join [[[the] team] %-string% (from|of)] [[the] mini[s](-| )game[s]] %string%</pre>
+    In this version, you can add the player in a team or mini game with the same syntax.
 </details>
 
 <details>
     <summary>Example</summary>
+    Version 1.0, 1.3:
     <pre>make player join the mini game "Test"</pre>
 </details>
 
@@ -780,6 +858,18 @@ Make join a player from a mini game of a mini-game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
+        </tr>
+        <tr>
+            <th>
+                <div title="Update of this syntax at this version.">New syntax</div>
+            </th>
+            <td>1.3</td>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -790,7 +880,11 @@ Make leave a player from a mini game.
 
 <details>
     <summary>Syntax</summary>
+    Version 1.0:
     <pre>make %player% leave [the] mini game %string%</pre>
+    Version 1.3:
+    <pre>make %player% leave [[[the] team] %-string% (from|of)] [[the] mini[s](-| )game[s]] %string%</pre>
+    In this version, you can remove a player from a team or a mini gae with the same syntax.
 </details>
 
 <details>
@@ -805,6 +899,18 @@ Make leave a player from a mini game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
+        </tr>
+        <tr>
+            <th>
+                <div title="Update of this syntax at this version.">New syntax</div>
+            </th>
+            <td>1.3</td>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
         </tr>
     </tbody>
 </table>
