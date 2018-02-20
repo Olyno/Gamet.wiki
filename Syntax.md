@@ -1380,6 +1380,9 @@ All players of a team of a mini game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Loop</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -1405,6 +1408,9 @@ All players of a mini game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Loop</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -1430,6 +1436,9 @@ All teams of a mini game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Loop</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -1455,6 +1464,9 @@ All mini game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Loop</div>
+            </th>
         </tr>
     </tbody>
 </table>
