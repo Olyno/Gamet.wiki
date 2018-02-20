@@ -547,7 +547,10 @@ Set the minimum of player of a mini game.
 
 <details>
     <summary>Syntax</summary>
+    Version 1.2:
     <pre>set [the] min[imum] [of] player (from|of) [[the] mini[s](-| )game[s]] %string% to %integer%</pre>
+    Version 1.3:
+    <pre>[the] min[imum] [of] [player] [(of|from) [team] %-string%] (from|of) [[the] mini[s](-| )game[s]] %string%</pre>
 </details>
 
 <details>
@@ -571,9 +574,6 @@ Set the minimum of player of a mini game.
                 <div title="Update of this syntax at this version.">New syntax</div>
             </th>
             <td>1.3</td>
-            <th>
-                <div title="Now the minimum of player is a expression.">[the] min[imum] [of] [player] [(of|from) [team] %-string%] (from|of) [[the] mini[s](-| )game[s]] %string%</div>
-            </th>
             <th>
                 <div title="Type of this syntax.">Expression</div>
             </th>
