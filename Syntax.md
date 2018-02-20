@@ -383,7 +383,7 @@ Load a mini-game.
 
 <details>
     <summary>Syntax</summary>
-    <pre>load mini[s]( |-)game[s] [named] %string%</pre>
+    <pre>load [[the] mini[s](-| )game[s] [named]] %string%</pre>
 </details>
 
 <details>
@@ -398,6 +398,9 @@ Load a mini-game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.2</td>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -408,7 +411,7 @@ Create a mini-game.
 
 <details>
     <summary>Syntax</summary>
-    <pre>create [a] mini game named %string%</pre>
+    <pre>create [[the] mini[s](-| )game[s] [named]] %string%</pre>
 </details>
 
 <details>
@@ -423,6 +426,21 @@ Create a mini-game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
+        </tr>
+        <tr>
+            <th>
+                <div title="Update of this syntax at this version.">New syntax</div>
+            </th>
+            <td>1.3</td>
+            <th>
+                <div title="Now you can create a mini game and a team in the same syntax">create [[(a|the)] [team] [named] %-string% for] [[the] mini[s](-| )game[s] [named]] %string%</div>
+            </th>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -433,7 +451,7 @@ Delete a mini-game.
 
 <details>
     <summary>Syntax</summary>
-    <pre>remove [the] mini game %string%</pre>
+    <pre>remove [[the] mini[s](-| )game[s]] mini game %string%</pre>
 </details>
 
 <details>
@@ -448,6 +466,9 @@ Delete a mini-game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -473,6 +494,21 @@ Create a team for a mini-game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
+        </tr>
+        <tr>
+            <th>
+                <div title="Update of this syntax at this version.">New syntax</div>
+            </th>
+            <td>1.3</td>
+            <th>
+                <div title="Now you can create a mini game and a team in the same syntax">create [[(a|the)] [team] [named] %-string% for] [[the] mini[s](-| )game[s] [named]] %string%</div>
+            </th>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -498,6 +534,9 @@ Remove a team from a mini-game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -523,6 +562,21 @@ Set the minimum of player of a mini game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.2</td>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
+        </tr>
+        <tr>
+            <th>
+                <div title="Update of this syntax at this version.">New syntax</div>
+            </th>
+            <td>1.3</td>
+            <th>
+                <div title="Now the minimum of player is a expression.">[the] min[imum] [of] [player] [(of|from) [team] %-string%] (from|of) [[the] mini[s](-| )game[s]] %string%</div>
+            </th>
+            <th>
+                <div title="Type of this syntax.">Expression</div>
+            </th>
         </tr>
     </tbody>
 </table>
