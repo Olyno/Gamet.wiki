@@ -21,7 +21,7 @@ __To do list__ :
  - [ ] Fix bugs
  - [ ] Promotion video and logo
  - [ ] Particules system (+ 1 addon)
- - [ ] Optimization
+ - [x] Optimization
  - [ ] Add examples of real minis games
  - [ ] Intelligent gui menu system (+ 1 addon)
  - [ ] Optional addon system
