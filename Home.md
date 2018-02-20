@@ -27,4 +27,4 @@ __To do list__ :
  - [ ] Optional addon system
  - [ ] Regeneration of the map
  - [ ] Matchmaking/Queue system
- - [ ] Session system
+ - [x] Session system
