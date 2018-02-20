@@ -22,11 +22,6 @@ When a team won points.
             </th>
             <td>1.0</td>
         </tr>
-        <tr>
-            <th>
-                <div title="test">Test</div>
-            </th>
-        </tr>
     </tbody>
 </table>
 
