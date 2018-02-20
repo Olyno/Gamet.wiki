@@ -175,6 +175,8 @@ When a team is deleted.
     </tbody>
 </table>
 
+<h3>On minimum player is set in mini game</h3>
+
 When the minimum player is set in mini-game.
 
 <details>
@@ -197,6 +199,8 @@ When the minimum player is set in mini-game.
         </tr>
     </tbody>
 </table>
+
+<h3>On maximum player is set in mini game</h3>
 
 When the maximum player is set in mini-game.
 
@@ -221,6 +225,8 @@ When the maximum player is set in mini-game.
     </tbody>
 </table>
 
+<h3>On minimum player is set in team</h3>
+
 When the minimum player set in team.
 
 <details>
@@ -243,6 +249,8 @@ When the minimum player set in team.
         </tr>
     </tbody>
 </table>
+
+<h3>On maximum player set in team</h3>
 
 When the maximum player set in team.
 
