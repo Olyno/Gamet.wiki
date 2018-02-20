@@ -517,7 +517,7 @@ Create a team for a mini-game.
     <pre>create [a] team named %string% for [[the] mini[s](-| )game[s]] %string%</pre>
     Version 1.3:
     <pre>create [[(a|the)] [team] [named] %-string% for] [[the] mini[s](-| )game[s] [named]] %string%</pre>
-    In this version, you can create a team and a mini game with the same syntxa.
+    In this version, you can create a team and a mini game with the same syntax.
 </details>
 
 <details>
@@ -921,21 +921,40 @@ Add points for a team of a mini game.
 
 <details>
     <summary>Syntax</summary>
+    Version 1.0:
     <pre>add %integer% point[s] for [[[the] team]] %string% (from|of) [[the] mini[s](-| )game[s]] %string%</pre>
+    Version 1.3:
+    <pre>point[s] (of|for) [[the] team] %string% (from|of) [[the] mini[s](-| )game[s]] %string%</pre>
+    In this version, you can add points to a team or/and a mini game with the same syntax. Also, it's now a expression.
 </details>
 
 <details>
     <summary>Example</summary>
+    Version 1.0:
     <pre>add 5 points for the team "Blue" from "Test"</pre>
+    Version 1.3:
+    <pre>add 5 to points of team "Blue" from "Test"</pre>
 </details>
 
 <table>
     <tbody>
-        <tr>
+       <tr>
             <th>
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
+        </tr>
+        <tr>
+            <th>
+                <div title="Update of this syntax at this version.">New syntax</div>
+            </th>
+            <td>1.3</td>
+            <th>
+                <div title="Type of this syntax.">Expression</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -946,12 +965,19 @@ Remove points from a team of a mini game.
 
 <details>
     <summary>Syntax</summary>
+    Version 1.0:
     <pre>remove %integer% point[s] from [[[the] team]] %string% (from|of) [[the] mini[s](-| )game[s]] %string%</pre>
+    Version 1.3:
+    <pre>point[s] (of|for) [[the] team] %string% (from|of) [[the] mini[s](-| )game[s]] %string%</pre>
+    In this version, you can remove points from a team or/and a mini game with the same syntax. Also, it's now a expression.
 </details>
 
 <details>
     <summary>Example</summary>
+    Version 1.0:
     <pre>remove 5 points from the team "Blue" from "Test"</pre>
+    Version 1.3:
+    <pre>remove 5 from points of the team "Blue" from "Test"</pre>
 </details>
 
 <table>
@@ -961,6 +987,18 @@ Remove points from a team of a mini game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
+        </tr>
+        <tr>
+            <th>
+                <div title="Update of this syntax at this version.">New syntax</div>
+            </th>
+            <td>1.3</td>
+            <th>
+                <div title="Type of this syntax.">Expression</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -972,11 +1010,16 @@ Reset points for a team of a mini game.
 <details>
     <summary>Syntax</summary>
     <pre>reset point[s] for [[[the] team]] %string% (from|of) [[the] mini[s](-| )game[s]] %string%</pre>
+    <pre>point[s] (of|for) [[the] team] %string% (from|of) [[the] mini[s](-| )game[s]] %string%</pre>
+    In this version, you can reset points from a team or/and a mini game with the same syntax. Also, it's now a expression.
 </details>
 
 <details>
     <summary>Example</summary>
+    Version 1.0:
     <pre>reset points for the team "Blue" from "Test"</pre>
+    Version 1.3:
+    <pre>reset points of the team "Blue" from "Test"</pre>
 </details>
 
 <table>
@@ -986,6 +1029,18 @@ Reset points for a team of a mini game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
+        </tr>
+        <tr>
+            <th>
+                <div title="Update of this syntax at this version.">New syntax</div>
+            </th>
+            <td>1.3</td>
+            <th>
+                <div title="Type of this syntax.">Expression</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -996,12 +1051,19 @@ Set spawn of a team of a mini game.
 
 <details>
     <summary>Syntax</summary>
+    Version 1.1:
     <pre>set spawn of [[the] team] %string% from [[the] mini game] %string% to %location%</pre>
+    Version 1.3:
+    <pre>spawn [of [[the] team] %-string%] (of|from) [[the] mini[s](-| )game[s]] %string%</pre>
+    In this version, you can set the spawn of a team and/or the mini game with the same syntax. Also, it's now a expression.
 </details>
 
 <details>
     <summary>Example</summary>
+    Version 1.1:
     <pre>Nothing</pre>
+    Version 1.3:
+    <pre>set spawn of team "Blue" of mini game "Test" to location of player</pre>
 </details>
 
 <table>
@@ -1011,6 +1073,18 @@ Set spawn of a team of a mini game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.1</td>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
+        </tr>
+        <tr>
+            <th>
+                <div title="Update of this syntax at this version.">New syntax</div>
+            </th>
+            <td>1.3</td>
+            <th>
+                <div title="Type of this syntax.">Expression</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -1021,12 +1095,19 @@ Set spawn of a mini-game.
 
 <details>
     <summary>Syntax</summary>
+    Version 1.1:
     <pre>set spawn of [[the] mini game] %string% to %location%</pre>
+    Version 1.3:
+    <pre>spawn [of [[the] team] %-string%] (of|from) [[the] mini[s](-| )game[s]] %string%</pre>
+    In this version, you can set the spawn of a team and/or the mini game with the same syntax. Also, it's now a expression.
 </details>
 
 <details>
     <summary>Example</summary>
+    Version 1.1:
     <pre>Nothing</pre>
+    Version 1.3:
+    <pre>set spawn of mini game "Test" to location of player</pre>
 </details>
 
 <table>
@@ -1036,6 +1117,18 @@ Set spawn of a mini-game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.1</td>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
+        </tr>
+        <tr>
+            <th>
+                <div title="Update of this syntax at this version.">New syntax</div>
+            </th>
+            <td>1.3</td>
+            <th>
+                <div title="Type of this syntax.">Expression</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -1048,12 +1141,19 @@ Number of point of a team of a mini game.
 
 <details>
     <summary>Syntax</summary>
+    Version 1.0:
     <pre>number of points of [[the] team] %string% from [[the] mini[s](-| )game[s]] %string%</pre>
+    Version 1.3:
+    <pre>point[s] (of|for) [[the] team] %string% (from|of) [[the] mini[s](-| )game[s]] %string%</pre>
+    In this version, you can get the number of points of a team or/and a mini game with the same syntax. Also, it's now a expression.
 </details>
 
 <details>
     <summary>Example</summary>
+    Version 1.0:
     <pre>if number of points of team "Blue" from "Test" = 5</pre>
+    Version 1.3:
+    <pre>set {_number} to points of team "Blue" from "Test"</pre>
 </details>
 
 <table>
@@ -1063,6 +1163,18 @@ Number of point of a team of a mini game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Expression</div>
+            </th>
+        </tr>
+        <tr>
+            <th>
+                <div title="Update of this syntax at this version.">New syntax</div>
+            </th>
+            <td>1.3</td>
+            <th>
+                <div title="Type of this syntax.">Expression</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -1073,12 +1185,19 @@ Team of player of a mini game.
 
 <details>
     <summary>Syntax</summary>
+    Version 1.0:
     <pre>[[the] team] of %player% from [[the] mini game] %string%</pre>
+    Version 1.3:
+    <pre>(0¦[the] team|1¦[the] mini[s](-| )game[s]) of %player%</pre>
+    In this version, you needn't precise the name of the min game for get the team of player.
 </details>
 
 <details>
     <summary>Example</summary>
-    <pre>if team of %player% from "Test" is "Blue"</pre>
+    Version 1.0:
+    <pre>if team of player from "Test" is "Blue"</pre>
+    Version 1.3:
+    <pre>if team of player is "Blue"</pre>
 </details>
 
 <table>
@@ -1088,6 +1207,18 @@ Team of player of a mini game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.0</td>
+            <th>
+                <div title="Type of this syntax.">Expression</div>
+            </th>
+        </tr>
+        <tr>
+            <th>
+                <div title="Update of this syntax at this version.">New syntax</div>
+            </th>
+            <td>1.3</td>
+            <th>
+                <div title="Type of this syntax.">Expression</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -1098,12 +1229,27 @@ Spawn of a team of a mini game.
 
 <details>
     <summary>Syntax</summary>
-    <pre>spawn of [[the] team] %string% from [[the] mini game] %string%</pre>
+    Version 1.0:
+    <pre>spawn of [[the] team] %string% from [[the] mini game] %string%</pre>*
+    Version 1.3:
+    <pre>spawn [of [[the] team] %-string%] (of|from) [[the] mini[s](-| )game[s]] %string%</pre>
+    In this version, you can set the spawn of a team and/or the mini game with the same syntax.
 </details>
 
 <details>
     <summary>Example</summary>
+    Version 1.1:
     <pre>if spawn of the team "Blue" from "Test" is location(0, 0, 0, world)</pre>
+    Version 1.3:
+    <pre>set {_spawn::*} to spawn of the team "Blue" from "Test"
+    
+    {_spawn::1} = world
+    {_spawn::2} = x
+    {_spawn::3} = y
+    {_spawn::4} = z
+    {_spawn::5} = yaw
+    {_spawn::6} = pitch
+    </pre>
 </details>
 
 <table>
@@ -1113,6 +1259,18 @@ Spawn of a team of a mini game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.1</td>
+            <th>
+                <div title="Type of this syntax.">Expression</div>
+            </th>
+        </tr>
+        <tr>
+            <th>
+                <div title="Update of this syntax at this version.">New syntax</div>
+            </th>
+            <td>1.3</td>
+            <th>
+                <div title="Type of this syntax.">Expression</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -1123,12 +1281,27 @@ Spawn of a mini-game.
 
 <details>
     <summary>Syntax</summary>
+    Version 1.1:
     <pre>spawn of [[the] mini game] %string%</pre>
+    Version 1.3:
+    <pre>spawn [of [[the] team] %-string%] (of|from) [[the] mini[s](-| )game[s]] %string%</pre>
+    In this version, you can set the spawn of a team and/or the mini game with the same syntax. Also, it's now a expression.
 </details>
 
 <details>
     <summary>Example</summary>
+    Version 1.1:
     <pre>if spawn of "Test" is location(0, 0, 0, world)</pre>
+    Version 1.3:
+    <pre>set {_spawn::*} to spawn of the team "Blue" from "Test"
+    
+    {_spawn::1} = world
+    {_spawn::2} = x
+    {_spawn::3} = y
+    {_spawn::4} = z
+    {_spawn::5} = yaw
+    {_spawn::6} = pitch
+    </pre>
 </details>
 
 <table>
@@ -1138,6 +1311,18 @@ Spawn of a mini-game.
                 <div title="Since which version it was added.">Since</div>
             </th>
             <td>1.1</td>
+            <th>
+                <div title="Type of this syntax.">Expression</div>
+            </th>
+        </tr>
+        <tr>
+            <th>
+                <div title="Update of this syntax at this version.">New syntax</div>
+            </th>
+            <td>1.3</td>
+            <th>
+                <div title="Type of this syntax.">Expression</div>
+            </th>
         </tr>
     </tbody>
 </table>
@@ -1171,7 +1356,7 @@ Set a variable to a random team.
 
 <h3>Random team</h3>
 
-Set a variable to a random team.
+Get a random team.
 
 <details>
     <summary>Syntax</summary>
@@ -1194,7 +1379,7 @@ Set a variable to a random team.
     </tbody>
 </table>
 
-<h2>Loops</h2>
+<h2>Loops (There are no more loops in version 1.3)</h2>
 
 <h3>All players of a team</h3>
 
