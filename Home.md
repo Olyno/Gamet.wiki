@@ -18,7 +18,7 @@ __To do list__ :
  - [x] Remake syntax
  - [x] Add examples in the wiki
  - [ ] Catch area system
- - [ ] Fix bugs
+ - [x] Fix bugs
  - [ ] Promotion video and logo
  - [ ] Particules system (+ 1 addon)
  - [x] Optimization
