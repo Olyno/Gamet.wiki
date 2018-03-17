@@ -190,8 +190,6 @@ Spawn of a mini-game.
     </tbody>
 </table>
 
-<h2>Expressions</h2>
-
 <h3>Random team</h3>
 
 Get a random team.
