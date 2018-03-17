@@ -1,4 +1,4 @@
-<h2>Conditions/Expressions</h2>
+<h2>Expressions</h2>
 
 <h3>Number of point of a team</h3>
 
