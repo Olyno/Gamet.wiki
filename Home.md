@@ -8,7 +8,7 @@ Tested in version : 1.12.1
 
 Need : SkUtilities, skript-mirror, skript-yaml and MundoSk
 
-__Next version:__ 1.3
+__Next version:__ 1.3b
 
 __To do list__ :
 
