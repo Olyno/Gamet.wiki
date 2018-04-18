@@ -11,3 +11,5 @@ Here you can see all syntax, informations and more about GameAPI.
 [Loops](https://github.com/AlexLew95/GameAPI/wiki/Loops)
 
 There are no loop in GameAPI 1.3+
+
+Click [here](https://github.com/AlexLew95/GameAPI/wiki/Example) for show [examples](https://github.com/AlexLew95/GameAPI/wiki/Example).
