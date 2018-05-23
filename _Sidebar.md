@@ -4,6 +4,8 @@ Here you can see all syntax, informations and more about GameAPI.
 
 [Events](https://github.com/AlexLew95/GameAPI/wiki/Events)
 
+[Conditions](https://github.com/AlexLew95/GameAPI/wiki/Conditions)
+
 [Effects](https://github.com/AlexLew95/GameAPI/wiki/Effects)
 
 [Expressions](https://github.com/AlexLew95/GameAPI/wiki/Expressions)
