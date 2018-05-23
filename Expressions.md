@@ -226,15 +226,47 @@ Get the last event with a team or mini game.
 
 <details>
     <summary>Syntax</summary>
-    Version 1.0:
+    Version 1.3:
     <pre>event-mini(-| |)game</pre>
     <pre>event(-| )team</pre>
 </details>
 
 <details>
     <summary>Example</summary>
-    Version 1.0:
+    Version 1.3:
     <pre>set {_randomteam} to event-team</pre>
+</details>
+
+<table>
+    <tbody>
+        <tr>
+            <th>
+                <div title="Since which version it was added.">Since</div>
+            </th>
+            <td>1.3</td>
+            <th>
+                <div title="Type of this syntax.">Expression</div>
+            </th>
+        </tr>
+    </tbody>
+</table>
+
+<h3>Friends group</h3>
+
+Add player to a friends group, or remove him. You can delete too the friend group.
+
+<details>
+    <summary>Syntax</summary>
+    Version 1.3:
+    <pre>[friends] group [with owner %-player%]</pre>
+</details>
+
+<details>
+    <summary>Example</summary>
+    Version 1.3:
+    <pre>add player to friend group with owner ("AlexLew" parsed as player)</pre>
+    <pre>remove player from friend group with owner ("AlexLew" parsed as player)</pre>
+    <pre>delete friend group with owner ("AlexLew" parsed as player)</pre>
 </details>
 
 <table>
