@@ -25,6 +25,6 @@ __To do list__ :
  - [ ] Add examples of real minis games
  - [ ] Intelligent gui menu system (+ 1 addon)
  - [ ] Optional addon system
- - [ ] Regeneration of the map
+ - [x] Regeneration of the map
  - [x] Matchmaking/Queue system
  - [x] Session system
