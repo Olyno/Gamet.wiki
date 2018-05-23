@@ -722,3 +722,95 @@ Set spawn of a mini-game.
         </tr>
     </tbody>
 </table>
+
+<h3>Start a mini-game</h3>
+
+Start a mini game.
+
+<details>
+    <summary>Syntax</summary>
+    Version 1.3:
+    <pre>start [[the] mini[s](-| )game[s] [named]] %string% [using session %-string%]</pre>
+</details>
+
+<details>
+    <summary>Example</summary>
+    Version 1.1:
+    <pre>Nothing</pre>
+    Version 1.3:
+    <pre>start mini game "test"</pre>
+</details>
+
+<table>
+    <tbody>
+        <tr>
+            <th>
+                <div title="Since which version it was added.">Since</div>
+            </th>
+            <td>1.3</td>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
+        </tr>
+    </tbody>
+</table>
+
+<h3>Regeneration of a mini game</h3>
+
+Regen the map of a mini game.
+
+<details>
+    <summary>Syntax</summary>
+    Version 1.3:
+    <pre>regen[eration] [[the] mini[s](-| )game[s] [named]] %string% [using session %-string%]</pre>
+</details>
+
+<details>
+    <summary>Example</summary>
+    Version 1.3:
+    <pre>regen mini game "test"</pre>
+</details>
+
+<table>
+    <tbody>
+        <tr>
+            <th>
+                <div title="Since which version it was added.">Since</div>
+            </th>
+            <td>1.3</td>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
+        </tr>
+    </tbody>
+</table>
+
+<h3>Create a friend group</h3>
+
+Create a friend group for a player.
+
+<details>
+    <summary>Syntax</summary>
+    Version 1.3:
+    <pre>create [friend] group with owner %player%</pre>
+</details>
+
+<details>
+    <summary>Example</summary>
+    Version 1.3:
+    <pre>create group with owner player</pre>
+</details>
+
+<table>
+    <tbody>
+        <tr>
+            <th>
+                <div title="Since which version it was added.">Since</div>
+            </th>
+            <td>1.3</td>
+            <th>
+                <div title="Type of this syntax.">Effect</div>
+            </th>
+        </tr>
+    </tbody>
+</table>
